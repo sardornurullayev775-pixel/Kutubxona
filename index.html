@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'zbekiston Kutubxonasi</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Sarlavha va navigatsiya -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">O'zbekiston <span>Kutubxonasi</span></div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Bosh sahifa</a></li>
+                        <li><a href="#">Kitoblar</a></li>
+                        <li><a href="#">Yangiliklar</a></li>
+                        <li><a href="#">Xizmatlar</a></li>
+                        <li><a href="#">Aloqa</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kirish qismi -->
+    <section class="hero">
+        <div class="container">
+            <h1>Bilim va Ma'rifat Markazi</h1>
+            <p>O'zbekistonning eng yirik kutubxonasi - minglab kitoblar, elektron resurslar va zamonaviy xizmatlar</p>
+            <a href="#" class="btn">A'zo bo'lish</a>
+        </div>
+    </section>
+
+    <!-- Qidiruv qismi -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Kitob nomi, muallif yoki janr bo'yicha qidiring...">
+                <button id="searchBtn">Qidirish</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kitoblar qismi -->
+    <section class="books-section">
+        <div class="container">
+            <h2 class="section-title">Mashhur Kitoblar</h2>
+            <div class="books-grid" id="booksContainer">
+                <!-- Kitoblar JavaScript orqali qo'shiladi -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Xizmatlar qismi -->
+    <section class="services-section">
+        <div class="container">
+            <h2 class="section-title">Bizning Xizmatlar</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📚</div>
+                    <h3>Kitob Ijarasi</h3>
+                    <p>Har qanday kitobni uyingizga olib ketishingiz mumkin</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Elektron Kutubxona</h3>
+                    <p>Onlayn kitoblar va ilmiy maqolalar bazasi</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📖</div>
+                    <h3>O'qish Zallari</h3>
+                    <p>Qulay va jim o'qish zallari</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>Treninglar</h3>
+                    <p>Adabiy tadbirlar va o'quv seminarlari</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yangiliklar qismi -->
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">So'nggi Yangiliklar</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-image"></div>
+                    <div class="news-content">
+                        <div class="news-date">15 Oktyabr, 2023</div>
+                        <h3>Yangi kitoblar qo'shildi</h3>
+                        <p>Kutubxonamizga 500 dan ortiq yangi kitoblar qo'shildi...</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image"></div>
+                    <div class="news-content">
+                        <div class="news-date">10 Oktyabr, 2023</div>
+                        <h3>Adabiy kecha</h3>
+                        <p>Yozuvchi Xudoyberdi To'xtaboyev bilan uchrashuv bo'lib o'tadi...</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image"></div>
+                    <div class="news-content">
+                        <div class="news-date">5 Oktyabr, 2023</div>
+                        <h3>Kutubxona yangilanishi</h3>
+                        <p>Kutubxonamiz yangi kompyuterlar va mebellar bilan ta'mirlandi...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Kutubxona</h3>
+                    <ul>
+                        <li><a href="#">Biz haqimizda</a></li>
+                        <li><a href="#">Tarix</a></li>
+                        <li><a href="#">Rahbariyat</a></li>
+                        <li><a href="#">Karyera</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Xizmatlar</h3>
+                    <ul>
+                        <li><a href="#">Kitob ijarasi</a></li>
+                        <li><a href="#">Elektron resurslar</a></li>
+                        <li><a href="#">O'qish zallari</a></li>
+                        <li><a href="#">Tadbir va seminarlar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Aloqa</h3>
+                    <ul>
+                        <li>Manzil: Toshkent sh., Yunusobod tumani</li>
+                        <li>Telefon: +998 71 123 45 67</li>
+                        <li>Email: info@kutubxona.uz</li>
+                        <li>Ish vaqti: 9:00 - 18:00</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Obuna bo'lish</h3>
+                    <p>Yangiliklar va tadbirlardan xabardor bo'lish uchun emailingizni kiriting</p>
+                    <div class="search-container" style="margin-top: 1rem;">
+                        <input type="email" placeholder="Email manzilingiz">
+                        <button>Obuna</button>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 O'zbekiston Kutubxonasi. Barcha huquqlar himoyalangan.
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
